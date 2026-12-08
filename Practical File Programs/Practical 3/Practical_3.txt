@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 3
+File Name: Practical_3.c
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concepts Used / Relevant Details:
+#include and #define directives, symbolic constants, function-like macros, comments (ignored by the compiler).
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_3.c -o Practical_3
+  ./Practical_3
