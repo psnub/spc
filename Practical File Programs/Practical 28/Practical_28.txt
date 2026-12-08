@@ -11,6 +11,3 @@ Create a program to add two complex numbers using the concept of structures in C
 Concepts Used / Relevant Details:
 Structure with real and imaginary members.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_28.c -o Practical_28
-  ./Practical_28
