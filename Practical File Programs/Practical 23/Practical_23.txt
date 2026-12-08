@@ -11,6 +11,3 @@ Given an array of integers, find all duplicates in the array.
 Concepts Used / Relevant Details:
 Arrays and nested loops; each duplicate value is reported once.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_23.c -o Practical_23
-  ./Practical_23
