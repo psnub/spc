@@ -11,6 +11,3 @@ Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "He
 Concepts Used / Relevant Details:
 Setup: install Code::Blocks with MinGW (or GCC), create a .c file, then build and run it. Program structure: preprocessor directive, main() function, statements and return value. Compilation flow: Preprocessing, Compilation, Assembly, Linking.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_1.c -o Practical_1
-  ./Practical_1
