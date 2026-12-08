@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 8
+File Name: Practical_8.c
+
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concepts Used / Relevant Details:
+Conditional (ternary) operator, implicit and explicit type conversion, ASCII values.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_8.c -o Practical_8
+  ./Practical_8
