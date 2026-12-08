@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 15
+File Name: Practical_15.c
+
+Aim:
+Write programs using switch case: (i) to check whether an input alphabet is a vowel or consonant (ii) to check whether a number is positive, negative or zero.
+
+Concepts Used / Relevant Details:
+switch-case, case fall-through, isalpha(), tolower().
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_15.c -o Practical_15
+  ./Practical_15
