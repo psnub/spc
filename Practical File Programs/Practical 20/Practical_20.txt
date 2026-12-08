@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 20
+File Name: Practical_20.c
+
+Aim:
+Write user-defined functions for (a) calculating factorial (b) checking prime number (c) swapping two numbers.
+
+Concepts Used / Relevant Details:
+User-defined functions, call by value and call by reference (pointers).
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_20.c -o Practical_20
+  ./Practical_20
