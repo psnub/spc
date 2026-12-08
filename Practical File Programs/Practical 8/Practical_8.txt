@@ -11,6 +11,3 @@ Write a program using ternary operator to find the maximum of three numbers. Per
 Concepts Used / Relevant Details:
 Conditional (ternary) operator, implicit and explicit type conversion, ASCII values.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_8.c -o Practical_8
-  ./Practical_8
