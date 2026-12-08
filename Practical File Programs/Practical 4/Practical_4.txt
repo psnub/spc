@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 4
+File Name: Practical_4.c
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concepts Used / Relevant Details:
+scanf(), reading a string with spaces, format specifiers, field width and precision.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_4.c -o Practical_4
+  ./Practical_4
