@@ -11,6 +11,3 @@ Experiment with auto, static, register, and extern variables.
 Concepts Used / Relevant Details:
 Storage classes decide the scope, lifetime and linkage of a variable.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_21.c -o Practical_21
-  ./Practical_21
