@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 16
+File Name: Practical_16.c
+
+Aim:
+Write a program to print the following patterns: (a) left-aligned star triangle (b) right-aligned star triangle (6 rows each).
+
+Concepts Used / Relevant Details:
+Nested for loops: outer loop for rows, inner loops for spaces and stars.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_16.c -o Practical_16
+  ./Practical_16
