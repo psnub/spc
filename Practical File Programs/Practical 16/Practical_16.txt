@@ -11,6 +11,3 @@ Write a program to print the following patterns: (a) left-aligned star triangle 
 Concepts Used / Relevant Details:
 Nested for loops: outer loop for rows, inner loops for spaces and stars.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_16.c -o Practical_16
-  ./Practical_16
