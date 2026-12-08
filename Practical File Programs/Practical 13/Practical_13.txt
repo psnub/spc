@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 13
+File Name: Practical_13.c
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number.
+
+Concepts Used / Relevant Details:
+Modulus and division by 10 inside a loop.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_13.c -o Practical_13
+  ./Practical_13
