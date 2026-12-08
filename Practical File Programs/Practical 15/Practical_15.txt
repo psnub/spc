@@ -11,6 +11,3 @@ Write programs using switch case: (i) to check whether an input alphabet is a vo
 Concepts Used / Relevant Details:
 switch-case, case fall-through, isalpha(), tolower().
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_15.c -o Practical_15
-  ./Practical_15
