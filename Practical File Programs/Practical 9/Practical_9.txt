@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 9
+File Name: Practical_9.c
+
+Aim:
+Write a program to evaluate the equations: (i) V = u + at (ii) S = ut + 1/2 atZ (iii) T = 2a +
+
+Concepts Used / Relevant Details:
+Arithmetic expressions, operator precedence, sqrt() from math.h (compile with
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_9.c -o Practical_9 -lm
+  ./Practical_9
