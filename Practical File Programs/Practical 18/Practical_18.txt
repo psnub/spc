@@ -11,6 +11,3 @@ Write programs for: (a) printing first 10 Fibonacci numbers (b) sum of even numb
 Concepts Used / Relevant Details:
 for loop, break, continue, goto and labels.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_18.c -o Practical_18
-  ./Practical_18
