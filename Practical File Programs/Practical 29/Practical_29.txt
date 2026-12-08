@@ -11,6 +11,4 @@ Implement in C to store the information of five employees using both concepts, i
 Concepts Used / Relevant Details:
 emp[5] is an array of structures; name[] and salary[] are arrays within the structure.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_29.c -o Practical_29
-  ./Practical_29
+
