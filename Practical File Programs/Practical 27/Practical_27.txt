@@ -11,6 +11,3 @@ Create a program to add two distances in inch and feet using the concept of stru
 Concepts Used / Relevant Details:
 Structures as function arguments and return values; 12 inches = 1 foot.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_27.c -o Practical_27
-  ./Practical_27
