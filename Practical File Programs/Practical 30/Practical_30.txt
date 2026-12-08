@@ -10,7 +10,3 @@ Write a menu driven program to show the use of in-built string functions like st
 
 Concepts Used / Relevant Details:
 string.h functions, do-while with switch. strrev() is not part of standard C (GCC on Linux lacks it), so it is written as reverse().
-
-Compilation & Execution (GCC/Clang):
-  gcc Practical_30.c -o Practical_30
-  ./Practical_30
