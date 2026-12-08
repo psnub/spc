@@ -11,6 +11,3 @@ Write a program to demonstrate different data types and type modifiers. Print si
 Concepts Used / Relevant Details:
 Basic data types, short, long, unsigned modifiers, sizeof operator (sizes depend on the compiler and system).
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_6.c -o Practical_6
-  ./Practical_6
