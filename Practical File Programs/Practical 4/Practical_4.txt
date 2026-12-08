@@ -11,6 +11,3 @@ Write a C program to take user input of name, age, and marks in three subjects. 
 Concepts Used / Relevant Details:
 scanf(), reading a string with spaces, format specifiers, field width and precision.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_4.c -o Practical_4
-  ./Practical_4
