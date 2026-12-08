@@ -11,6 +11,3 @@ Declare variables of different types (int, float, char) and constants. Assign va
 Concepts Used / Relevant Details:
 Data types, const and #define constants, identifier naming rules, global, local and block scope.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_5.c -o Practical_5
-  ./Practical_5
