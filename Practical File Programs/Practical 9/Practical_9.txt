@@ -11,6 +11,3 @@ Write a program to evaluate the equations: (i) V = u + at (ii) S = ut + 1/2 atZ 
 Concepts Used / Relevant Details:
 Arithmetic expressions, operator precedence, sqrt() from math.h (compile with
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_9.c -o Practical_9 -lm
-  ./Practical_9
