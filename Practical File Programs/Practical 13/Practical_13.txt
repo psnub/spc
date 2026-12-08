@@ -11,6 +11,4 @@ Create a program to count the digits in a number and then print the reverse of t
 Concepts Used / Relevant Details:
 Modulus and division by 10 inside a loop.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_13.c -o Practical_13
-  ./Practical_13
+
