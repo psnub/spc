@@ -11,6 +11,3 @@ Write a program using macros and preprocessor directives. Use #define to create 
 Concepts Used / Relevant Details:
 #include and #define directives, symbolic constants, function-like macros, comments (ignored by the compiler).
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_3.c -o Practical_3
-  ./Practical_3
