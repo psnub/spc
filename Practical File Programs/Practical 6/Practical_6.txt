@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 6
+File Name: Practical_6.c
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concepts Used / Relevant Details:
+Basic data types, short, long, unsigned modifiers, sizeof operator (sizes depend on the compiler and system).
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_6.c -o Practical_6
+  ./Practical_6
