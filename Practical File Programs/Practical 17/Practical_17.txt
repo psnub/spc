@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 17
+File Name: Practical_17.c
+
+Aim:
+Write a program to print the 6 x 6 pattern whose rows are 1 2 3 4 5 6, 2 4 6 8 10 12, ... 6 12
+
+Concepts Used / Relevant Details:
+Nested loops; each element is row number multiplied by column number.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_17.c -o Practical_17
+  ./Practical_17
