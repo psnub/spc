@@ -11,6 +11,3 @@ Implement a structure for student details. Store multiple students in an array a
 Concepts Used / Relevant Details:
 struct, array of structures, member access using the dot operator.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_26.c -o Practical_26
-  ./Practical_26
