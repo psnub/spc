@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 26
+File Name: Practical_26.c
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concepts Used / Relevant Details:
+struct, array of structures, member access using the dot operator.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_26.c -o Practical_26
+  ./Practical_26
