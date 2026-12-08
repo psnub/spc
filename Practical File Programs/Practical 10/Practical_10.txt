@@ -11,6 +11,3 @@ Create a program that calculates grades based on marks using if-else and else-if
 Concepts Used / Relevant Details:
 if-else, else-if ladder, switch-case, break, default.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_10.c -o Practical_10
-  ./Practical_10
