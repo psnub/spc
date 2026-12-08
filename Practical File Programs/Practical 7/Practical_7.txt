@@ -11,6 +11,3 @@ Implement a program to perform arithmetic, relational, logical, assignment, incr
 Concepts Used / Relevant Details:
 C operators and their results (1 means true, 0 means false).
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_7.c -o Practical_7
-  ./Practical_7
