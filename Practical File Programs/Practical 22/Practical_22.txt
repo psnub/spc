@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 22
+File Name: Practical_22.c
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concepts Used / Relevant Details:
+1D and 2D arrays, traversal using loops.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_22.c -o Practical_22
+  ./Practical_22
