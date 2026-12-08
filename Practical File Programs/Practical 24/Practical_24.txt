@@ -11,6 +11,3 @@ Create a program to multiply two matrices using multi-dimensional arrays.
 Concepts Used / Relevant Details:
 2D arrays, three nested loops; columns of A must equal rows of B.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_24.c -o Practical_24
-  ./Practical_24
