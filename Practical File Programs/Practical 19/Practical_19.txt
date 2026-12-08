@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 19
+File Name: Practical_19.c
+
+Aim:
+Write a program to display prime numbers between intervals using function.
+
+Concepts Used / Relevant Details:
+Function declaration, definition and call; return values.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_19.c -o Practical_19
+  ./Practical_19
