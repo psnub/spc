@@ -11,6 +11,3 @@ Implement a program to generate the Fibonacci series.
 Concepts Used / Relevant Details:
 Each term is the sum of the previous two; for loop.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_14.c -o Practical_14
-  ./Practical_14
