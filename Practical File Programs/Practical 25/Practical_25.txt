@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 25
+File Name: Practical_25.c
+
+Aim:
+Use array concept to find the transpose of a matrix.
+
+Concepts Used / Relevant Details:
+Transpose interchanges rows and columns.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_25.c -o Practical_25
+  ./Practical_25
