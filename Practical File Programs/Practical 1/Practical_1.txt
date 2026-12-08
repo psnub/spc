@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 1
+File Name: Practical_1.c
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors and compilation flow.
+
+Concepts Used / Relevant Details:
+Setup: install Code::Blocks with MinGW (or GCC), create a .c file, then build and run it. Program structure: preprocessor directive, main() function, statements and return value. Compilation flow: Preprocessing, Compilation, Assembly, Linking.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_1.c -o Practical_1
+  ./Practical_1
