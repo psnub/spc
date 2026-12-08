@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 12
+File Name: Practical_12.c
+
+Aim:
+Create a program to check whether a number is Armstrong or not using for loop.
+
+Concepts Used / Relevant Details:
+An Armstrong number equals the sum of its digits, each raised to the number of digits.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_12.c -o Practical_12 -lm
+  ./Practical_12
