@@ -11,6 +11,3 @@ Write a simple C program to print "Hello, C!" on the screen. Include comments, e
 Concepts Used / Relevant Details:
 Single-line and multi-line comments, main() function, printf(), escape sequences, return statement.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_2.c -o Practical_2
-  ./Practical_2
