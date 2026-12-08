@@ -1,0 +1,16 @@
+Subject: Structured Programming Concepts and Code (26CSE0105)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 2
+File Name: Practical_2.c
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax.
+
+Concepts Used / Relevant Details:
+Single-line and multi-line comments, main() function, printf(), escape sequences, return statement.
+
+Compilation & Execution (GCC/Clang):
+  gcc Practical_2.c -o Practical_2
+  ./Practical_2
