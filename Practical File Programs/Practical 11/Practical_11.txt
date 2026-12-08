@@ -11,6 +11,3 @@ Create a program using while loop to print the sum of first n natural numbers.
 Concepts Used / Relevant Details:
 while loop, loop counter, accumulator.
 
-Compilation & Execution (GCC/Clang):
-  gcc Practical_11.c -o Practical_11
-  ./Practical_11
